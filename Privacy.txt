@@ -1,0 +1,19 @@
+PRIVACY POLICY
+==============
+Last updated: April 2, 2026
+
+1. OVERVIEW
+   This is a placeholder privacy policy for GavOS.
+
+2. DATA COLLECTION
+   This application may process device names, MAC addresses, and network data
+   locally on your machine. No data is collected, stored, or transmitted to
+   any third party by the authors.
+
+3. RESPONSIBILITY
+   The authors accept no responsibility for how this application handles,
+   exposes, or transmits data in your environment. You are solely responsible
+   for securing your network and any data processed by this application.
+
+4. CHANGES
+   This policy may be updated at any time without notice.
